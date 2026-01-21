@@ -1,3 +1,16 @@
 __pycache__
+# Datasets
+*.zip
+dogs-vs-cats/
+
+# Modelos entrenados
+*.h5
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Entornos
+venv/
 .env
 .learn
